@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For You Stranger ❤️</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            background: linear-gradient(135deg, #ff4d6d, #ff8fa3, #ffc2d1);
+            font-family: Arial, sans-serif;
+            text-align: center;
+            color: white;
+            overflow: hidden;
+        }
+
+        .container {
+            margin-top: 80px;
+            animation: fadeIn 2s ease-in-out;
+        }
+
+        h1 {
+            font-size: 40px;
+            margin-bottom: 10px;
+            text-shadow: 0 0 15px rgba(255,255,255,0.8);
+        }
+
+        p {
+            font-size: 15px;
+            max-width: 400px;
+            margin: auto;
+            line-height: 1.8;
+        }
+
+        .heart {
+            font-size: 50px;
+            animation: pulse 1s infinite;
+            margin-top: 20px;
+        }
+
+        .love {
+            font-size: 30px;
+            font-weight: bold;
+            margin-top: 20px;
+            color: #fff700;
+            text-shadow: 0 0 20px #fff700;
+        }
+
+        @keyframes pulse {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.2); }
+            100% { transform: scale(1); }
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(50px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .emoji {
+            position: absolute;
+            font-size: 10px;
+            animation: float 6s linear infinite;
+        }
+
+        @keyframes float {
+            from {
+                transform: translateY(100vh);
+                opacity: 1;
+            }
+            to {
+                transform: translateY(-100px);
+                opacity: 0;
+            }
+        }
+    </style>
+</head 
+<body>
+
+    <div class="container">
+        <h1>❤ To : Davikha Rafani setyaningrum ❤</h1> FROM : Radityaadrmwn
+        <p>
+            haii vikhaa, ada satu hal yang mau aku sampein ke kamu vikhaa
+            makasihh yaa karna sudah hadir dan memberikan warna selama masa masa JHS kemarin terimakasih juga sudah menjadi alasan aku semangat belajar di kelas selama 3 tahun kemarin
+            terimaksih sudah mengajari aku dalam hidup untuk selalu berbuat baik dan ngga nakal. senyum kamu selalu  membuat aku seneng semasa SMP. dan maaf bila ada kesalahan dan kekecewaan yang pernah aku perbuat di masa smp.🙏 ini semoga kita di pertemukan kembali dalam ketidak sengajaan berikutnya.🤠
+          .
+        </p>
+
+        <div class="heart">👾🙏</div>
+
+        <div class="love">
+            THANK YOU VIKHAA!! ️
+        </div>
+
+        <p>
+            mungkin kata-kata ini sederhana bangett vik, tapi aku harap kamu bisa memaafkan segala kesalahan aku semasa di kelas atau di Jhs Ini selama 3 tahun kemarin.
+            Semoga kamu selalu sehat dan selalu bahagia tahu bahwa kamu sangat berarti. tetapp jaga kesehatan dan semangat untuk belajar nya ya vikhaa.. jangan sombong sombong yaa sama your ex inii hehehe😈
+        </p>
+    </div>
+
+    <script>
+        function createEmoji() {
+            const emoji = document.createElement("div");
+            emoji.classList.add("emoji");
+            emoji.innerHTML = ["❤️","💖","💕","💘","💝"][Math.floor(Math.random()*5)];
+            emoji.style.left = Math.random() * 100 + "vw";
+            emoji.style.animationDuration = (Math.random() * 3 + 3) + "s";
+            document.body.appendChild(emoji);
+ 
+            setTimeout(() => {
+                emoji.remove();
+            }, 6000);
+        }
+
+        setInterval(createEmoji, 300);
+    </script>
+
+</body>
+</html>
